@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Photo Search</h1>
+
+    <header>
+        
+            <input
+    type="text"
+    id="text"
+    placeholder="Search photos..."
+    onkeydown="if(event.key==='Enter') searchPhotos()"
+/>
+        
+
+        <button class="btn" onclick="searchPhotos()">
+            Search
+        </button>
+    </header>
+
+    <div class="photos_block"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
